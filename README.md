@@ -1,4 +1,4 @@
-<h1 align="center">Parsa Mortazavi</h1>
+<h1 align="center">SEYEDPARSA MORTAZAVI</h1>
 
 <p align="center">
   <strong>Python Developer</strong><br>
