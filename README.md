@@ -1,23 +1,90 @@
-# Hi 👋, I'm SEYEDPARSA MORTAZAVI
+<h1 align="center">Parsa Mortazavi</h1>
 
-### A CREATIVE PROGRAMER
-
-- 🌱 I'm currently learning **I’m currently learning JavaScript to enhance my frontend skills and exploring advanced Python libraries for AI & Backend development.**
-
-- 💬 Ask me about **Python, Html, Css, Wordpress**
-
-- 📫 How to reach me **parsamortazavi51@gmail.com**
-
-- ⚡ Fun fact **I code better than I sleep.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/parsamortazavi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="parsamortazavi" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/seyedparsamortazavi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="seyedparsamortazavi" height="30" width="40" /></a>
-<a href="https://kaggle.com/seyedparsamortazavi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="seyedparsamortazavi" height="30" width="40" /></a>
-<a href="https://hackerrank.com/parsamortazavi51" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="parsamortazavi51" height="30" width="40" /></a>
+<p align="center">
+  <strong>Python Developer</strong><br>
+  Backend Engineering · Software Development · AI Systems
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/anaconda" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=anaconda" alt="anaconda" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/blender" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=blender" alt="blender" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/django" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=django" alt="django" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/figma" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=figma" alt="figma" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/flask" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=flask" alt="flask" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/huggingface" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/huggingface" alt="huggingface" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/jupyter" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/keras" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" alt="keras" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/matplotlib" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/numpy" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/ollama" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/ollama" alt="ollama" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/opencv" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=opencv" alt="opencv" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/pandas" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/photoshop" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=photoshop" alt="photoshop" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/pytorch" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=pytorch" alt="pytorch" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/scikit_learn" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=scikitlearn" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tailwind" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tailwind" alt="tailwind" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tensorflow" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tensorflow" alt="tensorflow" width="40" height="40"/> </a></p>
+<p align="center">
+  <a href="https://info.parsamortazavi.workers.dev/">Website</a> ·
+  <a href="https://www.linkedin.com/in/seyedparsamortazavi/">LinkedIn</a> ·
+  <a href="https://kaggle.com/seyedparsamortazavi">Kaggle</a> ·
+  <a href="https://www.hackerrank.com/parsamortazavi51">HackerRank</a> ·
+  <a href="mailto:parsamortazavi51@gmail.com">Email</a>
+</p>
 
+---
+
+## About Me
+
+I'm a student developer focused on Python and software engineering, with a strong interest in backend development, artificial intelligence, and building practical software solutions.
+
+My experience and learning journey cover Python application development, backend services, data processing, and the integration of AI and computer vision technologies. I enjoy turning ideas into functional projects, understanding how different software components interact, and continuously improving my engineering skills.
+
+I'm particularly interested in the intersection of software engineering and artificial intelligence, where reliable applications meet intelligent systems.
+
+## Areas of Interest
+
+- **Python Development:** Application development, problem-solving, and building practical software solutions.
+- **Backend Engineering:** Developing backend services, REST APIs, and server-side applications using Python and FastAPI.
+- **Artificial Intelligence:** Exploring machine learning fundamentals and the development of intelligent applications.
+- **Data Science:** Data processing, preparation, and analysis using Python libraries such as NumPy and Pandas.
+- **Computer Vision:** Exploring visual recognition systems and integrating computer vision components into applications.
+- **Software Engineering:** Asynchronous programming, version control, debugging, and writing structured, maintainable code.
+
+## Selected Project
+
+### Iranian Sign Language Intelligence Platform (ISLIP)
+
+A private, collaborative project developed by a two-person team, focused on Iranian Sign Language recognition.
+
+**Technologies:** Python · FastAPI · MediaPipe · ONNX · Jinja2 · JavaScript · HTML · CSS
+
+The project brings together backend development, computer vision, and machine learning components to explore sign-language recognition through a practical software application.
+
+Working on ISLIP has provided collaborative development experience and practical exposure to integrating backend services with AI-related components.
+
+**Team Collaboration:** [Mehrzad](https://github.com/mehrzadmo586-rgb)
+
+*Private project — source code is not publicly available.*
+
+## Technologies & Tools
+
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Backend Development | FastAPI · REST APIs · Uvicorn |
+| Data Processing | NumPy · Pandas |
+| AI & Computer Vision | MediaPipe · ONNX · Machine Learning fundamentals |
+| Web Development | HTML · CSS · JavaScript · Jinja2 |
+| Asynchronous Programming | Python `asyncio` |
+| Development Tools | Git · GitHub |
+
+## Current Learning & Development
+
+- Advancing Python programming and software development skills
+- Backend engineering and API design
+- Machine learning and practical AI development
+- AI systems design and software architecture
+- Data analysis and working with structured datasets
+- Writing clean, maintainable, and scalable applications
+
+## Other Projects
+
+- **[Python Async Tasks](https://github.com/parsamortazavi/Pyhton-Async-Tasks)** — Exploring asynchronous programming and concurrent task execution using Python's `asyncio`.
+- **[Guess the Number](https://github.com/parsamortazavi/guess-the-number)** — A simple Python command-line number guessing game.
+
+## Connect With Me
+
+- **Website:** [info.parsamortazavi.workers.dev](https://info.parsamortazavi.workers.dev/)
+- **LinkedIn:** [seyedparsamortazavi](https://www.linkedin.com/in/seyedparsamortazavi/)
+- **GitHub:** [parsamortazavi](https://github.com/parsamortazavi)
+- **Kaggle:** [seyedparsamortazavi](https://kaggle.com/seyedparsamortazavi)
+- **HackerRank:** [parsamortazavi51](https://www.hackerrank.com/parsamortazavi51)
+- **Email:** [parsamortazavi51@gmail.com](mailto:parsamortazavi51@gmail.com)
+
+---
+
+<p align="center">
+  <sub>Building through practice. Learning through engineering.</sub>
+</p>
