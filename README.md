@@ -2,75 +2,85 @@
 
 <p align="center">
   <strong>Python Developer</strong><br>
-  Backend Development · Software Engineering · Applied AI
+  Backend Engineering · Software Development · AI Systems
 </p>
 
 ---
 
-## About
+## About Me
 
-I'm a student developer focused on Python and software engineering. I'm particularly interested in backend development and building practical applications that bring together reliable software and AI-related components.
+I'm a student developer focused on Python and software engineering, with a strong interest in backend development, artificial intelligence, and building practical software solutions.
 
-I've worked on independent Python projects and a collaborative sign-language recognition project. I enjoy learning by building, understanding the reasoning behind technical decisions, and improving code through iteration.
+My experience and learning journey cover Python application development, backend services, data processing, and the integration of AI and computer vision technologies. I enjoy turning ideas into functional projects, understanding how different software components interact, and continuously improving my engineering skills.
 
-## Focus Areas
+I'm particularly interested in the intersection of software engineering and artificial intelligence, where reliable applications meet intelligent systems.
 
-- **Python Development** — application development, reusable code, and problem-solving.
-- **Backend Development** — APIs and server-side applications with Python and FastAPI.
-- **Applied AI** — integrating machine-learning and computer-vision components into software.
-- **Data Processing** — working with structured data using NumPy and Pandas.
-- **Software Engineering** — asynchronous programming, debugging, version control, and maintainable code.
+## Areas of Interest
+
+- **Python Development:** Application development, problem-solving, and building practical software solutions.
+- **Backend Engineering:** Developing backend services, REST APIs, and server-side applications using Python and FastAPI.
+- **Artificial Intelligence:** Exploring machine learning fundamentals and the development of intelligent applications.
+- **Data Science:** Data processing, preparation, and analysis using Python libraries such as NumPy and Pandas.
+- **Computer Vision:** Exploring visual recognition systems and integrating computer vision components into applications.
+- **Software Engineering:** Asynchronous programming, version control, debugging, and writing structured, maintainable code.
 
 ## Selected Projects
 
+### Iranian Sign Language Intelligence Platform (ISLIP)
+
+A private, collaborative project developed by a two-person team, focused on Iranian Sign Language recognition.
+
+**Technologies:** Python · FastAPI · MediaPipe · ONNX · Jinja2 · JavaScript · HTML · CSS
+
+The project brings together backend development, computer vision, and machine learning components to explore sign-language recognition through a practical software application.
+
+Working on ISLIP has provided collaborative development experience and practical exposure to integrating backend services with AI-related components.
+
+**Team Collaboration:** [SEYEDMEHRZAD MOHAMMADI](https://github.com/mehrzadmo586-rgb)
+
+*Private project — source code is not publicly available.*
+
 ### [Prefixly](https://github.com/parsamortazavi/prefixly)
 
-A lightweight Python utility for converting numerical values between SI prefixes.
+A lightweight Python tool for converting numerical values between SI prefixes.
 
 - Uses `decimal.Decimal` for decimal-based calculations.
 - Separates validation, conversion, and result formatting.
 - Supports SI prefixes from pico to tera.
-- Has no third-party dependencies.
+- Requires no third-party dependencies.
 
-**Current release:** [v1.0.0](https://github.com/parsamortazavi/prefixly/releases/tag/v1.0.0)
+**Latest release:** [v1.0.0](https://github.com/parsamortazavi/prefixly/releases/tag/v1.0.0)
 
-### Iranian Sign Language Intelligence Platform (ISLIP)
+### [Python Async Tasks](https://github.com/parsamortazavi/Python-Async-Tasks)
 
-A private collaborative project developed by a two-person team, focused on Iranian Sign Language recognition.
+A small project demonstrating coroutines, task creation, and concurrent execution with Python's `asyncio`.
 
-**Technologies used:** Python · FastAPI · MediaPipe · ONNX · Jinja2 · JavaScript · HTML · CSS
+### [Guess the Number](https://github.com/parsamortazavi/guess-the-number)
 
-The project combines backend services with computer-vision and machine-learning components. Working on it has provided practical experience with team collaboration and integrating AI-related components into an application.
+A simple Python command-line number guessing game with guess counting and locally stored best-score tracking.
 
-**Collaborator:** [Mehrzad](https://github.com/mehrzadmo586-rgb)
+## Technologies & Tools
 
-*Private project; source code is not publicly available.*
-
-## Additional Projects
-
-- **[Python Async Tasks](https://github.com/parsamortazavi/Python-Async-Tasks)** — a small project demonstrating coroutines, task creation, and concurrent execution with Python's `asyncio`.
-- **[Guess the Number](https://github.com/parsamortazavi/guess-the-number)** — a Python command-line game with guess counting and locally stored best-score tracking.
-
-## Technologies
-
-| Area | Tools and Technologies |
+| Category | Technologies |
 |---|---|
 | Programming | Python |
-| Backend | FastAPI · Uvicorn · REST APIs |
-| Data | NumPy · Pandas |
+| Backend Development | FastAPI · REST APIs · Uvicorn |
+| Data Processing | NumPy · Pandas |
 | AI & Computer Vision | MediaPipe · ONNX · Machine Learning fundamentals |
-| Web | Jinja2 · HTML · CSS · JavaScript |
-| Asynchronous Programming | `asyncio` |
-| Developer Tools | Git · GitHub |
+| Web Development | HTML · CSS · JavaScript · Jinja2 |
+| Asynchronous Programming | Python `asyncio` |
+| Development Tools | Git · GitHub |
 
-## Currently Learning
+## Current Learning & Development
 
-- Writing and testing maintainable Python applications
-- Backend development and API design
-- Software architecture and system design fundamentals
-- Practical machine learning and AI integration
+- Advancing Python programming and software development skills
+- Backend engineering and API design
+- Machine learning and practical AI development
+- AI systems design and software architecture
+- Data analysis and working with structured datasets
+- Writing clean, maintainable applications
 
-## Contact
+## Connect With Me
 
 <p align="center">
   <a href="https://info.parsamortazavi.workers.dev/">Website</a> ·
